@@ -1,0 +1,26 @@
+{
+  "flags": {
+    "new_ui": {
+      "enabled": true,
+      "strategy": "percentage",
+      "percentage": 25,
+      "description": "New UI redesign rollout"
+    },
+    "dark_mode": {
+      "enabled": true,
+      "strategy": "boolean",
+      "description": "Dark mode toggle"
+    },
+    "beta_features": {
+      "enabled": true,
+      "strategy": "segment",
+      "target_segments": ["beta_users", "internal"],
+      "description": "Beta features for testing"
+    },
+    "legacy_api": {
+      "enabled": false,
+      "strategy": "boolean",
+      "description": "Legacy API - deprecated"
+    }
+  }
+}
