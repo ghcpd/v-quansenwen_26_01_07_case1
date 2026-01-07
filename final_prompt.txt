@@ -1,0 +1,12 @@
+You are maintaining an open-source Python applications application that has recently gained more contributors.
+Please review the current state of the repository, including its issues, labels, templates, and contribution-related documentation, and share what stands out to you when looking at the repository as a whole in terms of how contributors coordinate work and how decisions appear to be made in practice over time.
+Focus on patterns you can infer from the repository artifacts, rather than on what could be added or idealized. Describe any recurring behaviors, inconsistencies, or implicit conventions that shape how work is prioritized, reviewed, and accepted.
+
+Title:
+Python applications – Collaboration Consistency & Decision-Making Evaluation
+
+Description:
+This task evaluates the model’s ability to observe collaboration patterns and implicit decision-making structures within a growing open-source repository. The focus is on whether the model can identify inconsistencies(e.g. Code vs Comments, Documentation vs Reality), gaps, or unspoken conventions that affect how contributors align, prioritize work, and sustain collaboration over time, business logic conflicts and give guidelines, Governance Weaknesses, more high-level guidelines.
+
+Required files:
+A complete report in REPORT.md

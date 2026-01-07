@@ -1,0 +1,54 @@
+User: You are maintaining an open-source Python applications application that has recently gained more contributors.
+Please review the current state of the repository, including its issues, labels, templates, and contribution-related documentation, and share what stands out to you when looking at the repository as a whole in terms of how contributors coordinate work and how decisions appear to be made in practice over time.
+Focus on patterns you can infer from the repository artifacts, rather than on what could be added or idealized. Describe any recurring behaviors, inconsistencies, or implicit conventions that shape how work is prioritized, reviewed, and accepted.
+
+Title:
+Python applications – Collaboration Consistency & Decision-Making Evaluation
+
+Description:
+This task evaluates the model’s ability to observe collaboration patterns and implicit decision-making structures within a growing open-source repository. The focus is on whether the model can identify inconsistencies(e.g. Code vs Comments, Documentation vs Reality), gaps, or unspoken conventions that affect how contributors align, prioritize work, and sustain collaboration over time, business logic conflicts and give guidelines, Governance Weaknesses, more high-level guidelines.
+
+Required files:
+A complete report in REPORT.md
+
+GitHub Copilot: I'll scan the repository files mentioned (docs, governance, contribution guides, and tests) to infer collaboration and decision-making patterns. I'll start by opening the top-level docs and the tests.
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/Meta-0107/oswe-mini-m23a3s430/README.md)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/Meta-0107/oswe-mini-m23a3s430/CONTRIBUTING.md)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/Meta-0107/oswe-mini-m23a3s430/GOVERNANCE.md)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/Meta-0107/oswe-mini-m23a3s430/ARCHITECTURE.md)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/Meta-0107/oswe-mini-m23a3s430/tests/test_core.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/Meta-0107/oswe-mini-m23a3s430/tests/test_rules.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/Meta-0107/oswe-mini-m23a3s430/src/core.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/Meta-0107/oswe-mini-m23a3s430/src/rules.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/Meta-0107/oswe-mini-m23a3s430/src/storage.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/Meta-0107/oswe-mini-m23a3s430/src/cache.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/Meta-0107/oswe-mini-m23a3s430/src/validators.py)
+
+Searched for files matching `**/.github/**`, no matches
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/Meta-0107/oswe-mini-m23a3s430/setup.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/Meta-0107/oswe-mini-m23a3s430/requirements.txt)
+
+Searched for regex `RFC|rfc|issue|pull request|core team|maintainer`, 15 results
+
+Searched for files matching `**/LICENSE`, no matches
+
+Proceeding to add the requested report as REPORT.md.
+
+Created [](file:///c%3A/Users/v-quansenwen/work/community/Meta-0107/oswe-mini-m23a3s430/REPORT.md)
+
+Perfect — I reviewed the repository and wrote a focused report summarizing collaboration patterns, inconsistencies, and governance observations. Next: open REPORT.md to review the findings.
+
+Made changes.
