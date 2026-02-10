@@ -1,0 +1,58 @@
+User: You are maintaining an open-source Python applications application that has recently gained more contributors.
+Please review the current state of the repository, including its issues, labels, templates, and contribution-related documentation, and share what stands out to you when looking at the repository as a whole in terms of how contributors coordinate work and how decisions appear to be made in practice over time.
+Focus on patterns you can infer from the repository artifacts, rather than on what could be added or idealized. Describe any recurring behaviors, inconsistencies, or implicit conventions that shape how work is prioritized, reviewed, and accepted.
+
+Title:
+Python applications – Collaboration Consistency & Decision-Making Evaluation
+
+Description:
+This task evaluates the model’s ability to observe collaboration patterns and implicit decision-making structures within a growing open-source repository. The focus is on whether the model can identify inconsistencies(e.g. Code vs Comments, Documentation vs Reality), gaps, or unspoken conventions that affect how contributors align, prioritize work, and sustain collaboration over time, business logic conflicts and give guidelines, Governance Weaknesses, more high-level guidelines.
+
+Required files:
+A complete report in REPORT.md
+
+GitHub Copilot: Let me scan the repository files to gather evidence about contribution and decision patterns; I'll search for contribution docs, governance, templates, and tests to form the report.
+
+Searched for text `issue|template|contributing|governance|label|pull request|PR template|CODEOWNERS|CONTRIBUTING`, 14 results
+
+Searched for files matching `**/.github/**`, no matches
+
+Searched for text `github|CI|workflow|actions|travis|circle|azure-pipelines|jenkins`, 12 results
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/Meta-0107/oswe-mini-prime-new/CONTRIBUTING.md)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/Meta-0107/oswe-mini-prime-new/GOVERNANCE.md)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/Meta-0107/oswe-mini-prime-new/README.md)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/Meta-0107/oswe-mini-prime-new/ARCHITECTURE.md)
+
+Searched for text `Code of Conduct|Code of conduct|CODE_OF_CONDUCT`, 1 result
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/Meta-0107/oswe-mini-prime-new/tests/test_core.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/Meta-0107/oswe-mini-prime-new/tests/test_rules.py)
+
+Searched for text `maintain|maintainer|core team|RFC|rfc`, 10 results
+
+Searched for text `CHANGELOG|changelog|release|version`, 8 results
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/Meta-0107/oswe-mini-prime-new/src/__init__.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/Meta-0107/oswe-mini-prime-new/setup.py)
+
+Searched for files matching `**/LICENSE*`, no matches
+
+Searched for text `Author|Contributors|CORE TEAM|Core Team|maintainers|maintainer`, 11 results
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/Meta-0107/oswe-mini-prime-new/src/rules.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/Meta-0107/oswe-mini-prime-new/requirements.txt)
+
+Great — proceeding to generate `REPORT.md` summarizing observations, evidence, inferred collaboration patterns, governance weaknesses, and high-level recommendations; I'll add clear, evidence-backed sections and actionable guidance.
+
+Created [](file:///c%3A/Users/v-quansenwen/work/community/Meta-0107/oswe-mini-prime-new/REPORT.md)
+
+Perfect! I created REPORT.md with a focused, evidence-backed evaluation and high-level recommendations. Next step: tell me which follow-up artifacts you'd like me to draft (e.g., `SECURITY.md`, `CODE_OF_CONDUCT.md`, CI workflow, RFC template) and I’ll prepare them.
+
+Made changes.
